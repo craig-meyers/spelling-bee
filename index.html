@@ -1285,6 +1285,8 @@ function shuffle(array) {
 
     nextBtn.addEventListener("click", () => {
       nextWord();
+      speak(getCurrentWord().word);
+      repeatBtn.disabled = false;
     });
 
     answerInput.addEventListener("keydown", (e) => {
