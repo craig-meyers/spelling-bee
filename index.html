@@ -183,11 +183,6 @@
       color: #1d1b4c;
     }
 
-    .voice-settings { margin-bottom: 12px; padding: 10px 12px; border: 1px solid #e5e7eb; border-radius: 12px; }
-    .voice-settings summary { cursor: pointer; font-weight: 600; color: #374151; }
-    .voice-settings label { display: block; margin-top: 10px; font-size: 0.9rem; }
-    .voice-settings select, .voice-settings input[type="range"] { width: 100%; margin-top: 5px; font-size: 16px; }
-    .voice-settings select { padding: 8px; border: 1px solid #d1d5db; border-radius: 8px; background: white; color: #111827; }
     #audioStatus { font-size: 0.85rem; color: #555; margin-top: 6px; }
     /* Small screens: stack buttons more cleanly */
     @media (max-width: 480px) {
@@ -219,15 +214,7 @@
       Hear the word, the definition, or a sentence, then try to spell it. Star tricky words and check the report to see what to practice.
     </div>
 
-    <details class="voice-settings">
-      <summary>🎙️ Voice &amp; speaking speed</summary>
-      <label for="voiceSelect">Voice</label>
-      <select id="voiceSelect"><option value="">Deep narrator (automatic)</option></select>
-      <label for="speechRate">Speaking speed: <output id="rateValue" for="speechRate">0.80×</output></label>
-      <input id="speechRate" type="range" min="0.60" max="1.20" step="0.05" value="0.80" />
-      <button id="previewVoice" class="secondary" type="button">▶ Preview voice</button>
-      <div id="audioStatus" role="status" aria-live="polite">Keep silent mode off on iPhone.</div>
-    </details>
+    <div id="audioStatus" class="hidden" role="status" aria-live="polite"></div>
 
     <!-- ROW 1: audio controls -->
     <div class="row">
@@ -1371,6 +1358,678 @@
     "word": "undulating",
     "definition": "Moving smoothly up and down like waves.",
     "sentence": "The undulating hills stretched into the distance."
+  },
+  {
+    "number": 185,
+    "word": "comprehensible",
+    "definition": "Able to be understood easily.",
+    "sentence": "The teacher made the difficult topic comprehensible."
+  },
+  {
+    "number": 187,
+    "word": "trenchant",
+    "definition": "Sharp, clear, and effective, especially in expressing criticism.",
+    "sentence": "Her trenchant remarks made everyone reconsider the plan."
+  },
+  {
+    "number": 188,
+    "word": "phantasmal",
+    "definition": "Like a ghost or an illusion.",
+    "sentence": "A phantasmal figure appeared in the fog."
+  },
+  {
+    "number": 189,
+    "word": "despondent",
+    "definition": "Feeling deeply discouraged or without hope.",
+    "sentence": "He felt despondent after losing the championship."
+  },
+  {
+    "number": 190,
+    "word": "arachnid",
+    "definition": "An animal with eight legs, such as a spider or scorpion.",
+    "sentence": "A spider is an arachnid."
+  },
+  {
+    "number": 191,
+    "word": "echolocation",
+    "definition": "Locating objects by making sounds and listening for their echoes.",
+    "sentence": "Bats use echolocation to find insects in the dark."
+  },
+  {
+    "number": 192,
+    "word": "affinities",
+    "definition": "Natural attractions, connections, or similarities.",
+    "sentence": "The two friends discovered affinities for music and art."
+  },
+  {
+    "number": 193,
+    "word": "conflagration",
+    "definition": "A large, destructive fire.",
+    "sentence": "Firefighters worked to contain the conflagration."
+  },
+  {
+    "number": 194,
+    "word": "embodiment",
+    "definition": "A person or thing that represents an idea or quality.",
+    "sentence": "The volunteer was the embodiment of kindness."
+  },
+  {
+    "number": 195,
+    "word": "thermotaxis",
+    "definition": "Movement of an organism toward or away from a source of heat.",
+    "sentence": "The researchers observed thermotaxis in tiny worms."
+  },
+  {
+    "number": 196,
+    "word": "porpoises",
+    "definition": "Small marine mammals related to dolphins.",
+    "sentence": "We saw porpoises swimming near the boat."
+  },
+  {
+    "number": 197,
+    "word": "inaugurate",
+    "definition": "To formally begin something or install someone in an office.",
+    "sentence": "The mayor will inaugurate the new library."
+  },
+  {
+    "number": 198,
+    "word": "psychological",
+    "definition": "Relating to the mind, thoughts, feelings, or behavior.",
+    "sentence": "The team discussed the psychological benefits of teamwork."
+  },
+  {
+    "number": 199,
+    "word": "bioluminescence",
+    "definition": "Light produced by living organisms through a chemical reaction.",
+    "sentence": "The glowing jellyfish displayed bioluminescence."
+  },
+  {
+    "number": 200,
+    "word": "assemblage",
+    "definition": "A collection or gathering of people or things.",
+    "sentence": "The museum displayed an assemblage of ancient tools."
+  },
+  {
+    "number": 202,
+    "word": "leprosy",
+    "definition": "An infectious disease that can affect the skin and nerves.",
+    "sentence": "The doctor explained that leprosy can be treated with medicine."
+  },
+  {
+    "number": 203,
+    "word": "asymmetric",
+    "definition": "Not exactly the same on both sides.",
+    "sentence": "The artist created an asymmetric design."
+  },
+  {
+    "number": 204,
+    "word": "eureka",
+    "definition": "An expression of excitement after making a discovery.",
+    "sentence": "She shouted eureka when she solved the puzzle."
+  },
+  {
+    "number": 205,
+    "word": "shar-pei",
+    "definition": "A dog breed known for its loose, wrinkled skin.",
+    "sentence": "The shar-pei curled up on the rug."
+  },
+  {
+    "number": 206,
+    "word": "annelids",
+    "definition": "Segmented worms, including earthworms and leeches.",
+    "sentence": "Earthworms belong to a group called annelids."
+  },
+  {
+    "number": 207,
+    "word": "endothermy",
+    "definition": "The ability of an animal to produce body heat internally.",
+    "sentence": "Endothermy helps birds stay warm on cold days."
+  },
+  {
+    "number": 209,
+    "word": "éclair",
+    "definition": "A long pastry filled with cream and often topped with chocolate icing.",
+    "sentence": "He chose a chocolate éclair from the bakery."
+  },
+  {
+    "number": 210,
+    "word": "Pennsylvania",
+    "definition": "A state in the eastern United States.",
+    "sentence": "Our family drove through Pennsylvania."
+  },
+  {
+    "number": 211,
+    "word": "irascibility",
+    "definition": "A tendency to become angry easily.",
+    "sentence": "His irascibility made small disagreements difficult to resolve."
+  },
+  {
+    "number": 212,
+    "word": "ampulla",
+    "definition": "A rounded vessel or a widened, saclike part of a tube in the body.",
+    "sentence": "The anatomy book illustrated an ampulla in the inner ear."
+  },
+  {
+    "number": 214,
+    "word": "sensilla",
+    "definition": "Small sensory structures found on insects and other arthropods.",
+    "sentence": "The insect uses sensilla on its antennae to detect odors."
+  },
+  {
+    "number": 215,
+    "word": "Amharic",
+    "definition": "A language spoken mainly in Ethiopia.",
+    "sentence": "She learned several greetings in Amharic."
+  },
+  {
+    "number": 216,
+    "word": "eponymous",
+    "definition": "Having or giving the same name as a person or thing.",
+    "sentence": "The hero of the eponymous novel shares its title."
+  },
+  {
+    "number": 217,
+    "word": "Gloucester",
+    "definition": "A city in southwestern England, also the name of other places.",
+    "sentence": "The tourists visited the cathedral in Gloucester."
+  },
+  {
+    "number": 218,
+    "word": "Presbyterian",
+    "definition": "Relating to a Christian denomination governed by elected elders.",
+    "sentence": "The Presbyterian church hosted a community concert."
+  },
+  {
+    "number": 219,
+    "word": "prosciutto",
+    "definition": "Italian dry-cured ham, usually sliced very thinly.",
+    "sentence": "The chef served prosciutto with melon."
+  },
+  {
+    "number": 220,
+    "word": "Sierra Leone",
+    "definition": "A country on the Atlantic coast of West Africa.",
+    "sentence": "The class located Sierra Leone on the map."
+  },
+  {
+    "number": 221,
+    "word": "chitinous",
+    "definition": "Made of or containing chitin, a substance found in the outer coverings of many insects.",
+    "sentence": "The beetle has a hard chitinous covering."
+  },
+  {
+    "number": 222,
+    "word": "vibrissae",
+    "definition": "Stiff sensory hairs, such as a cat's whiskers.",
+    "sentence": "A cat uses its vibrissae to sense nearby objects."
+  },
+  {
+    "number": 223,
+    "word": "trichobothria",
+    "definition": "Fine sensory hairs on certain arthropods, such as spiders, that detect air movement.",
+    "sentence": "The spider's trichobothria detected a light breeze."
+  },
+  {
+    "number": 224,
+    "word": "Bildungsroman",
+    "definition": "A novel about the development of a person from youth toward adulthood.",
+    "sentence": "The class read a Bildungsroman about a young person's journey to maturity."
+  },
+  {
+    "number": 225,
+    "word": "Cappadocia",
+    "definition": "A historical region in central Turkey known for unusual rock formations.",
+    "sentence": "Visitors admired the towering rock formations of Cappadocia."
+  },
+  {
+    "number": 226,
+    "word": "game",
+    "definition": "An activity played for fun or competition according to rules.",
+    "sentence": "We played a game of basketball."
+  },
+  {
+    "number": 227,
+    "word": "crate",
+    "definition": "A sturdy container used for storing or transporting things.",
+    "sentence": "The apples arrived in a wooden crate."
+  },
+  {
+    "number": 228,
+    "word": "meeting",
+    "definition": "A gathering of people for a discussion or shared purpose.",
+    "sentence": "The team held a meeting before practice."
+  },
+  {
+    "number": 229,
+    "word": "tidy",
+    "definition": "Neat and orderly.",
+    "sentence": "She kept her desk tidy."
+  },
+  {
+    "number": 230,
+    "word": "upkeep",
+    "definition": "The work or cost of keeping something in good condition.",
+    "sentence": "The park requires regular upkeep."
+  },
+  {
+    "number": 231,
+    "word": "hurry",
+    "definition": "To move or act quickly.",
+    "sentence": "We had to hurry to catch the bus."
+  },
+  {
+    "number": 232,
+    "word": "taco",
+    "definition": "A folded or rolled tortilla filled with food.",
+    "sentence": "He ordered a bean taco for lunch."
+  },
+  {
+    "number": 233,
+    "word": "tally",
+    "definition": "A count or record of a total.",
+    "sentence": "The coach kept a tally of the points."
+  },
+  {
+    "number": 234,
+    "word": "pint",
+    "definition": "A unit of liquid volume equal to two cups in the United States.",
+    "sentence": "She bought a pint of milk."
+  },
+  {
+    "number": 235,
+    "word": "impact",
+    "definition": "A strong effect or the force of one thing striking another.",
+    "sentence": "The new playground had a positive impact on the community."
+  },
+  {
+    "number": 236,
+    "word": "stench",
+    "definition": "A strong, unpleasant smell.",
+    "sentence": "A terrible stench came from the garbage bin."
+  },
+  {
+    "number": 237,
+    "word": "lily",
+    "definition": "A flowering plant with large, often trumpet-shaped flowers.",
+    "sentence": "A white lily grew beside the garden path."
+  },
+  {
+    "number": 238,
+    "word": "huddle",
+    "definition": "To gather closely together in a small group.",
+    "sentence": "The players formed a huddle before the game."
+  },
+  {
+    "number": 239,
+    "word": "abuse",
+    "definition": "Cruel treatment or improper use of something.",
+    "sentence": "The animal shelter protects pets from abuse."
+  },
+  {
+    "number": 240,
+    "word": "cherish",
+    "definition": "To care for or value something deeply.",
+    "sentence": "We cherish our family traditions."
+  },
+  {
+    "number": 241,
+    "word": "waylay",
+    "definition": "To stop or approach someone unexpectedly along their route.",
+    "sentence": "The reporters hoped to waylay the mayor outside the building."
+  },
+  {
+    "number": 242,
+    "word": "tomato",
+    "definition": "A juicy fruit often used as a vegetable in cooking.",
+    "sentence": "She sliced a tomato for her sandwich."
+  },
+  {
+    "number": 243,
+    "word": "yikes",
+    "definition": "An exclamation of surprise, alarm, or dismay.",
+    "sentence": "He shouted yikes when the balloon popped."
+  },
+  {
+    "number": 244,
+    "word": "squad",
+    "definition": "A small group of people working or playing together.",
+    "sentence": "The squad practiced its defensive drills."
+  },
+  {
+    "number": 245,
+    "word": "bedding",
+    "definition": "Sheets, blankets, and other materials used on a bed.",
+    "sentence": "We washed the bedding on Saturday."
+  },
+  {
+    "number": 246,
+    "word": "outspoken",
+    "definition": "Willing to express opinions openly and directly.",
+    "sentence": "She was outspoken about protecting the park."
+  },
+  {
+    "number": 247,
+    "word": "smooch",
+    "definition": "A kiss, or the act of kissing.",
+    "sentence": "The puppy gave him a sloppy smooch."
+  },
+  {
+    "number": 248,
+    "word": "teacher",
+    "definition": "A person who helps others learn.",
+    "sentence": "The teacher explained the new lesson."
+  },
+  {
+    "number": 249,
+    "word": "scratched",
+    "definition": "Made a mark by scraping a surface or rubbed an itch.",
+    "sentence": "The cat scratched the wooden post."
+  },
+  {
+    "number": 250,
+    "word": "Tuesday",
+    "definition": "The day of the week between Monday and Wednesday.",
+    "sentence": "Basketball practice is on Tuesday."
+  },
+  {
+    "number": 251,
+    "word": "geezer",
+    "definition": "An informal word for a man, especially an older man.",
+    "sentence": "The character jokingly called himself an old geezer."
+  },
+  {
+    "number": 252,
+    "word": "destiny",
+    "definition": "What is believed to happen to someone in the future.",
+    "sentence": "The hero believed it was his destiny to help others."
+  },
+  {
+    "number": 253,
+    "word": "shuttle",
+    "definition": "A vehicle that regularly takes people between two places.",
+    "sentence": "We caught a shuttle to the airport."
+  },
+  {
+    "number": 254,
+    "word": "personal",
+    "definition": "Relating to an individual or their private life.",
+    "sentence": "She kept her personal belongings in a locker."
+  },
+  {
+    "number": 255,
+    "word": "menace",
+    "definition": "A person or thing that poses a danger or threat.",
+    "sentence": "The fallen tree was a menace to passing traffic."
+  },
+  {
+    "number": 256,
+    "word": "turnip",
+    "definition": "A root vegetable with a rounded, often white or purple root.",
+    "sentence": "We added a turnip to the vegetable soup."
+  },
+  {
+    "number": 257,
+    "word": "custard",
+    "definition": "A sweet, smooth mixture often made with milk, eggs, and sugar.",
+    "sentence": "He spooned warm custard over the pie."
+  },
+  {
+    "number": 258,
+    "word": "bagel",
+    "definition": "A ring-shaped bread roll traditionally boiled before baking.",
+    "sentence": "She ate a toasted bagel for breakfast."
+  },
+  {
+    "number": 259,
+    "word": "radar",
+    "definition": "A system that uses radio waves to detect the position or movement of objects.",
+    "sentence": "The weather radar showed a storm approaching."
+  },
+  {
+    "number": 260,
+    "word": "except",
+    "definition": "Not including a particular person or thing.",
+    "sentence": "Everyone finished the race except one runner."
+  },
+  {
+    "number": 261,
+    "word": "cartoonish",
+    "definition": "Looking or behaving in an exaggerated way like a cartoon.",
+    "sentence": "The character had cartoonish expressions."
+  },
+  {
+    "number": 262,
+    "word": "review",
+    "definition": "To look over or examine something again.",
+    "sentence": "River will review his spelling words after dinner."
+  },
+  {
+    "number": 263,
+    "word": "vitality",
+    "definition": "Energy, strength, or liveliness.",
+    "sentence": "The puppy was full of vitality."
+  },
+  {
+    "number": 264,
+    "word": "tempting",
+    "definition": "Attractive or appealing enough to make someone want something.",
+    "sentence": "The smell of fresh cookies was tempting."
+  },
+  {
+    "number": 265,
+    "word": "rodeo",
+    "definition": "An event featuring competitions involving horses, cattle, and riding skills.",
+    "sentence": "The crowd watched the riders at the rodeo."
+  },
+  {
+    "number": 266,
+    "word": "vamoose",
+    "definition": "To leave quickly.",
+    "sentence": "The character decided to vamoose before the rain started."
+  },
+  {
+    "number": 267,
+    "word": "strength",
+    "definition": "Physical power or the ability to withstand difficulty.",
+    "sentence": "Regular practice improved his strength."
+  },
+  {
+    "number": 268,
+    "word": "cultural",
+    "definition": "Relating to the customs, arts, beliefs, or way of life of a group.",
+    "sentence": "The festival celebrated cultural traditions from around the world."
+  },
+  {
+    "number": 269,
+    "word": "quibble",
+    "definition": "To argue over a small or unimportant detail.",
+    "sentence": "They began to quibble over the rules of the game."
+  },
+  {
+    "number": 270,
+    "word": "unethical",
+    "definition": "Not following accepted standards of right and wrong.",
+    "sentence": "Cheating on a test is unethical."
+  },
+  {
+    "number": 271,
+    "word": "spectrum",
+    "definition": "A range of related things, such as the colors in visible light.",
+    "sentence": "A prism separates light into a spectrum of colors."
+  },
+  {
+    "number": 272,
+    "word": "referee",
+    "definition": "An official who makes sure players follow the rules of a game.",
+    "sentence": "The referee blew the whistle."
+  },
+  {
+    "number": 273,
+    "word": "italics",
+    "definition": "A style of lettering that usually slants to the right.",
+    "sentence": "The book title was printed in italics."
+  },
+  {
+    "number": 274,
+    "word": "wrangler",
+    "definition": "A person who handles or cares for horses or cattle.",
+    "sentence": "The wrangler guided the horses into the stable."
+  },
+  {
+    "number": 275,
+    "word": "bambino",
+    "definition": "An Italian word for a little child or baby.",
+    "sentence": "The proud grandfather called the little boy bambino."
+  },
+  {
+    "number": 276,
+    "word": "courageous",
+    "definition": "Showing bravery in the face of fear or difficulty.",
+    "sentence": "The courageous student spoke up for a friend."
+  },
+  {
+    "number": 277,
+    "word": "simulate",
+    "definition": "To imitate the conditions or behavior of something.",
+    "sentence": "The computer program can simulate a thunderstorm."
+  },
+  {
+    "number": 278,
+    "word": "empathetic",
+    "definition": "Able to understand and share another person's feelings.",
+    "sentence": "She was empathetic when her teammate felt disappointed."
+  },
+  {
+    "number": 279,
+    "word": "stealthy",
+    "definition": "Quiet and careful to avoid being noticed.",
+    "sentence": "The stealthy cat crept toward its toy."
+  },
+  {
+    "number": 280,
+    "word": "wren",
+    "definition": "A small songbird, often with a short, upright tail.",
+    "sentence": "A wren built a nest in the garden."
+  },
+  {
+    "number": 281,
+    "word": "genuine",
+    "definition": "Real, authentic, or sincere.",
+    "sentence": "His smile showed genuine excitement."
+  },
+  {
+    "number": 282,
+    "word": "perfunctory",
+    "definition": "Done with little care or interest, merely as a routine.",
+    "sentence": "He gave the instructions a perfunctory glance."
+  },
+  {
+    "number": 283,
+    "word": "nefarious",
+    "definition": "Extremely wicked or criminal.",
+    "sentence": "The detective uncovered the villain's nefarious plan."
+  },
+  {
+    "number": 284,
+    "word": "assistance",
+    "definition": "Help or support given to someone.",
+    "sentence": "She asked for assistance with the heavy box."
+  },
+  {
+    "number": 285,
+    "word": "impressionable",
+    "definition": "Easily influenced by other people's ideas or actions.",
+    "sentence": "Young readers can be impressionable."
+  },
+  {
+    "number": 286,
+    "word": "genesis",
+    "definition": "The origin or beginning of something.",
+    "sentence": "The journal described the genesis of the project."
+  },
+  {
+    "number": 287,
+    "word": "quagmire",
+    "definition": "Soft, wet, muddy ground or a difficult situation.",
+    "sentence": "The hikers avoided the muddy quagmire."
+  },
+  {
+    "number": 288,
+    "word": "uncouth",
+    "definition": "Rude or lacking good manners.",
+    "sentence": "His uncouth remarks upset the guests."
+  },
+  {
+    "number": 289,
+    "word": "javelin",
+    "definition": "A long spear thrown in an athletic competition.",
+    "sentence": "The athlete threw the javelin across the field."
+  },
+  {
+    "number": 290,
+    "word": "scaffolding",
+    "definition": "A temporary framework used to support workers during construction or repairs.",
+    "sentence": "Workers stood on the scaffolding to repair the roof."
+  },
+  {
+    "number": 291,
+    "word": "radium",
+    "definition": "A radioactive metallic chemical element.",
+    "sentence": "Marie Curie helped discover radium."
+  },
+  {
+    "number": 292,
+    "word": "catastrophic",
+    "definition": "Causing great damage or disaster.",
+    "sentence": "The flood caused catastrophic damage to the town."
+  },
+  {
+    "number": 293,
+    "word": "edifice",
+    "definition": "A large or impressive building.",
+    "sentence": "The ancient edifice stood at the center of the city."
+  },
+  {
+    "number": 294,
+    "word": "vinyl",
+    "definition": "A type of plastic used in many products, including records.",
+    "sentence": "Dad played a vinyl record on the turntable."
+  },
+  {
+    "number": 295,
+    "word": "encryption",
+    "definition": "Changing information into a coded form to protect it from unauthorized access.",
+    "sentence": "The app uses encryption to protect messages."
+  },
+  {
+    "number": 296,
+    "word": "gelato",
+    "definition": "A dense, frozen Italian dessert similar to ice cream.",
+    "sentence": "We shared chocolate gelato after dinner."
+  },
+  {
+    "number": 297,
+    "word": "mariachi",
+    "definition": "A traditional Mexican musical group or its style of music.",
+    "sentence": "A mariachi band performed at the festival."
+  },
+  {
+    "number": 298,
+    "word": "bishopric",
+    "definition": "The area or office governed by a bishop.",
+    "sentence": "The historical map showed the boundaries of the bishopric."
+  },
+  {
+    "number": 299,
+    "word": "allele",
+    "definition": "One of the different versions of a gene.",
+    "sentence": "An allele can influence an inherited trait."
+  },
+  {
+    "number": 300,
+    "word": "chimichurri",
+    "definition": "A sauce usually made with parsley, garlic, oil, and vinegar.",
+    "sentence": "The chef served grilled vegetables with chimichurri."
   }
 ];
     // ==== END WORD LIST ====
@@ -1420,100 +2079,64 @@ function shuffle(array) {
       return WORDS[currentIndex];
     }
 
-    const voiceSelect = document.getElementById("voiceSelect");
-    const speechRate = document.getElementById("speechRate");
-    const rateValue = document.getElementById("rateValue");
     const audioStatus = document.getElementById("audioStatus");
     const synth = window.speechSynthesis;
     let activeUtterance = null;
-    let selectedVoice = "";
-    let availableVoices = [];
-    try {
-      selectedVoice = localStorage.getItem("bee.voice") || "";
-      const savedRate = Number(localStorage.getItem("bee.rate") || "0.8");
-      if (Number.isFinite(savedRate) && savedRate >= 0.6 && savedRate <= 1.2) speechRate.value = savedRate;
-    } catch (e) { /* private browsing may restrict storage */ }
+    let narrator = null;
 
-    function saveVoiceSettings() {
-      try {
-        localStorage.setItem("bee.voice", selectedVoice);
-        localStorage.setItem("bee.rate", speechRate.value);
-      } catch (e) {}
-    }
-
+    // Prefer a high-quality American English voice. Keep pitch natural rather
+    // than artificially deepening the speaker, and never use old voice settings.
     function narratorVoice() {
-      const english = availableVoices.filter(v => /^en(?:-|_)/i.test(v.lang));
-      const preferred = [/^aaron\b/i, /^fred\b/i, /^tom\b/i, /^alex\b/i, /^evan\b/i, /^nathan\b/i, /^reed\b/i, /microsoft (guy|david|mark)/i, /google us english male/i, /\bmale\b/i];
+      if (narrator) return narrator;
+      if (!synth) return null;
+      const english = synth.getVoices().filter(v => /^en(?:[-_]|$)/i.test(v.lang));
       const us = english.filter(v => /^en[-_]US$/i.test(v.lang));
-      for (const pattern of preferred) {
-        const voice = us.find(v => pattern.test(v.name)) || english.find(v => pattern.test(v.name));
-        if (voice) return voice;
-      }
-      return us.find(v => v.default) || us[0] || english.find(v => v.default) || english[0] || null;
+      const candidates = us.length ? us : english;
+      const quality = /premium|enhanced|natural|neural/i;
+      const preferred = /^(Samantha|Ava|Allison|Alex|Tom|Google US English|Microsoft (Aria|Jenny|Guy))/i;
+      narrator = candidates.find(v => quality.test(v.name) && preferred.test(v.name))
+        || candidates.find(v => quality.test(v.name))
+        || candidates.find(v => preferred.test(v.name))
+        || candidates.find(v => v.default)
+        || candidates[0]
+        || null;
+      return narrator;
     }
 
-    function refreshVoices() {
-      if (!synth) return;
-      availableVoices = synth.getVoices();
-      const english = availableVoices.filter(v => /^en(?:-|_)/i.test(v.lang));
-      const preferred = narratorVoice();
-      voiceSelect.replaceChildren();
-      const automatic = document.createElement("option");
-      automatic.value = "";
-      automatic.textContent = "Deep narrator (automatic)" + (preferred ? " — " + preferred.name : "");
-      voiceSelect.appendChild(automatic);
-      for (const voice of english) {
-        const option = document.createElement("option");
-        option.value = voice.voiceURI;
-        option.textContent = voice.name + " (" + voice.lang + ")";
-        voiceSelect.appendChild(option);
-      }
-      voiceSelect.value = english.some(v => v.voiceURI === selectedVoice) ? selectedVoice : "";
+    if (synth && synth.addEventListener) {
+      synth.addEventListener("voiceschanged", () => { narrator = null; narratorVoice(); });
     }
+    narratorVoice();
 
-    function updateRateLabel() {
-      rateValue.textContent = Number(speechRate.value).toFixed(2) + "×";
+    function audioMessage(message) {
+      audioStatus.textContent = message;
+      if (message) audioStatus.classList.remove("hidden");
+      else audioStatus.classList.add("hidden");
     }
-    updateRateLabel();
-    refreshVoices();
-    if (synth && synth.addEventListener) synth.addEventListener("voiceschanged", refreshVoices);
-    voiceSelect.addEventListener("change", () => {
-      selectedVoice = voiceSelect.value;
-      saveVoiceSettings();
-    });
-    speechRate.addEventListener("input", () => {
-      updateRateLabel();
-      saveVoiceSettings();
-    });
-    document.getElementById("previewVoice").addEventListener("click", () => {
-      speak("Welcome to spelling bee practice. Take your time and do your best.");
-    });
 
     function speak(text) {
       if (!synth || !window.SpeechSynthesisUtterance) {
-        audioStatus.textContent = "Text-to-speech is not supported in this browser.";
-        alert(audioStatus.textContent);
+        audioMessage("Text-to-speech is not supported in this browser.");
         return;
       }
-      refreshVoices();
-      const chosen = availableVoices.find(v => v.voiceURI === selectedVoice) || narratorVoice();
-      const utterance = new SpeechSynthesisUtterance(text);
+      const chosen = narratorVoice();
+      const utterance = new window.SpeechSynthesisUtterance(text);
       if (chosen) utterance.voice = chosen;
       utterance.lang = chosen ? chosen.lang : "en-US";
-      utterance.rate = Number(speechRate.value);
-      utterance.pitch = voiceSelect.value ? 0.9 : 0.75;
+      utterance.rate = 0.82;
+      utterance.pitch = 1;
       utterance.volume = 1;
       utterance.onend = () => { if (activeUtterance === utterance) activeUtterance = null; };
       utterance.onerror = (event) => {
         if (activeUtterance !== utterance) return;
         activeUtterance = null;
         if (event.error !== "canceled" && event.error !== "interrupted") {
-          audioStatus.textContent = "Audio could not play. Try another voice and check silent mode.";
+          audioMessage("Audio could not play. Check your volume and turn off silent mode, then tap Hear Word again.");
         }
       };
       synth.cancel();
       activeUtterance = utterance;
-      audioStatus.textContent = "Keep silent mode off on iPhone.";
+      audioMessage("");
       synth.speak(utterance);
     }
 
